@@ -9,6 +9,13 @@ A mobile-first compass PWA with a Qibla compass and customizable appearance.
 - Qibla bearing calculated locally from the device's current location
 - Manual markpoints: enter a bearing such as `165` and save it on the rotating dial
 - Named, colour-coded markpoints saved on the device
+- Import and export markpoints as JSON
+- GPS coordinates, altitude, speed and accuracy (when provided by the device)
+- On-screen bubble level using device orientation sensors
+- Approximate great-circle distance to the Kaaba
+- Qibla alignment indicator with optional vibration alert
+- Screen-awake toggle and fullscreen mode
+- Calibration guidance and expanded sensor controls
 - Royal emerald, black and gold Qibla presentation
 - Customizable needle colours, size and glow
 - Customizable dial colour, style and degree-mark density
